@@ -12,10 +12,6 @@ public class Customer {
 
     /**
      * Constructs a new Customer with the specified details.
-     * @param customerId The unique identifier for the customer account.
-     * @param name The full name of the customer.
-     * @param email The email address used for account login and communication.
-     * @param password The secure password for account authentication.
      */
     public  Customer(String customerId, String name, String email, String password) {
         this.customerId = customerId;
@@ -26,8 +22,6 @@ public class Customer {
 
     /**
      * Registers a new customer account in the system.
-     * Displays a confirmation message upon successful registration.
-     * @return void
      */
     public void register() {
         System.out.println("Customer " + name + " registered.");
@@ -35,8 +29,6 @@ public class Customer {
 
     /**
      * Authenticates and logs the customer into their account.
-     * Displays a confirmation message upon successful login.
-     * @return void
      */
     public void login() {
         System.out.println("Customer " + name + " logged in.");
@@ -44,8 +36,6 @@ public class Customer {
 
     /**
      * Displays all available products in the catalog.
-     * Allows the customer to browse items for purchase.
-     * @return void
      */
     public void viewProducts() {
         System.out.println("Viewing products...");
@@ -53,8 +43,6 @@ public class Customer {
 
     /**
      * Adds a selected product to the customer's shopping cart.
-     * Displays a confirmation message after adding the item.
-     * @return void
      */
     public void addToCart() {
         System.out.println("Product added to cart.");
@@ -62,10 +50,12 @@ public class Customer {
 
     /**
      * Initiates the checkout process for items in the cart.
-     * Processes payment and completes the order.
-     * @return void
      */
     public void checkout() {
         System.out.println("Proceeding to checkout...");
     }
 }
+
+
+
+

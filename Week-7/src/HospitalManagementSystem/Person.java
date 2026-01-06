@@ -14,12 +14,6 @@ public class Person {
 
     /**
      * Constructs a new Person with the specified details.
-     * @param personID The unique identifier assigned to the person.
-     * @param name The full name of the person.
-     * @param age The age of the person in years.
-     * @param gender The gender of the person (e.g., Male, Female).
-     * @param address The residential address of the person.
-     * @param contactDetails The phone number or email for contacting the person.
      */
     public Person(String personID, String name, int age, String gender, String address, String contactDetails) {
         this.personID = personID;
@@ -32,8 +26,6 @@ public class Person {
 
     /**
      * Displays all personal details of the person to the console.
-     * Outputs personID, name, age, gender, address, and contact details.
-     * @return void
      */
     public void viewPersonalDetails() {
         System.out.println("Person ID: " + personID);
@@ -44,3 +36,4 @@ public class Person {
         System.out.println("Contact Details: " + contactDetails);
     }
 }
+

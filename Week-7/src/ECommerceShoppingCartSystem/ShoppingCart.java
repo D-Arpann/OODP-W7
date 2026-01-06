@@ -13,7 +13,6 @@ public class ShoppingCart {
 
     /**
      * Constructs a new empty ShoppingCart.
-     * Initializes the cart with no items and zero total price.
      */
     public ShoppingCart() {
         this.cartItems = new ArrayList<>();
@@ -22,8 +21,6 @@ public class ShoppingCart {
 
     /**
      * Adds a product to the shopping cart.
-     * Displays a confirmation message after adding the item.
-     * @return void
      */
     public void addProduct() {
         System.out.println("Product added to cart.");
@@ -31,8 +28,6 @@ public class ShoppingCart {
 
     /**
      * Removes a product from the shopping cart.
-     * Displays a confirmation message after removing the item.
-     * @return void
      */
     public void removeProduct() {
         System.out.println("Product removed from cart.");
@@ -40,8 +35,6 @@ public class ShoppingCart {
 
     /**
      * Calculates and displays the total price of all items in the cart.
-     * Sums up the prices of all products based on their quantities.
-     * @return void
      */
     public void calculateTotalPrice() {
         System.out.println("Total price calculated: " + totalPrice);
@@ -49,10 +42,11 @@ public class ShoppingCart {
 
     /**
      * Displays all items currently in the shopping cart.
-     * Shows product details and quantities for each item.
-     * @return void
      */
     public void viewCartItems() {
         System.out.println("Viewing cart items...");
     }
 }
+
+
+
